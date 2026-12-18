@@ -1,4 +1,4 @@
-**SQL – Sales & Inventory Management System
+SQL – Sales & Inventory Management System
 Project Objectives
 1. To design and develop a structured relational database for managing sales, products, customers, and inventory records.
 2. To organize and maintain business data efficiently using SQL Server.
